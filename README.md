@@ -9,7 +9,7 @@
 <p>Intern at <a href="https://dataparts.ai/">dataparts.ai</a> &nbsp;·&nbsp; Chennai, India</p>
 
 <p>
-  <a href="https://trinab-shan.com">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://trinabshan.com">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/trinab-shan-s/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:trinabshan06@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://github.com/trinab-shan?tab=repositories">Repositories</a>
@@ -23,7 +23,7 @@ I work mainly on backend services: API design, persistence, testing and debuggin
 
 ## Selected Work
 
-### [Open Locker](https://github.com/Trinishan/Open_Locker)
+### [Open Locker](https://github.com/trinab-shan/Open_Locker)
 
 <sub><b>BACKEND ENGINEERING &nbsp;/&nbsp; SECURITY</b></sub>
 
@@ -172,7 +172,7 @@ Ordinary deletion leaves data on disk and no record of what was done. CertiWipe 
   <a href="https://www.linkedin.com/in/trinab-shan-s/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:trinabshan06@gmail.com">trinabshan06@gmail.com</a> &nbsp;·&nbsp;
   <a href="https://github.com/trinab-shan">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://trinab-shan.com">trinab-shan.com</a>
+  <a href="https://trinabshan.com">trinabshan.com</a>
 </p>
 
 </div>
