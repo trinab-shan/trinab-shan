@@ -1,207 +1,135 @@
-
-<!-- ========================================================= -->
-<!--                  TRINAB SHAN S.                            -->
-<!--                  GITHUB PROFILE README                     -->
-<!-- ========================================================= -->
-
 <div align="center">
 
-  <h1>Hi, I'm Trinab Shan S. 👋</h1>
+<h1>Trinab Shan S.</h1>
 
-  <h3>Backend-Focused Software Developer | AI/ML | Security Engineering</h3>
+<p><b>Backend-Focused Software Developer &nbsp;|&nbsp; AI/ML &nbsp;|&nbsp; Application Security</b></p>
 
-  <p>
-    <b>Building practical software systems. Understanding how they work.
-    Making them more reliable and secure.</b>
-  </p>
+<p>Building software that holds up: understanding how systems work, then making them more reliable and secure.</p>
 
-  <p>
-    <a href="https://www.linkedin.com/in/trinab-shan-s/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="https://github.com/trinab-shan">
-      <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-    </a>
-    <a href="https://trinab-shan.com">
-      <img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-    </a>
-  </p>
+<p>Intern at <a href="https://dataparts.ai/">dataparts.ai</a> &nbsp;·&nbsp; Chennai, India</p>
 
-  <img src="https://komarev.com/ghpvc/?username=trinab-shan&style=flat-square&color=blueviolet&label=PROFILE+VIEWS" alt="Profile views"/>
+<p>
+  <a href="https://www.linkedin.com/in/trinab-shan-s/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:trinabshan06@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/trinab-shan?tab=repositories">Repositories</a>
+  <!-- Enable once the site is live: &nbsp;·&nbsp; <a href="https://trinab-shan.com">Portfolio</a> -->
+</p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+I work mainly on backend services: API design, persistence, testing and debugging. Alongside that, I explore application security and apply machine learning to practical problems. I would rather understand why a system behaves the way it does than settle for code that only appears to work.
 
-I'm a **Computer Science and Engineering undergraduate specialising in Artificial Intelligence and Machine Learning** at KCG College of Technology, Chennai.
+## Selected Work
 
-I'm interested in building software that solves real problems, with a particular focus on backend engineering, API development, database systems, application security, and AI/ML.
+### [Open Plate](https://github.com/trinab-shan/dapa_open_plate)
 
-I learn best by building things, breaking them, understanding why they fail, and figuring out how to make them better. I enjoy exploring systems beyond their surface-level functionality, from backend architecture and data flow to testing, debugging, and security.
+<sub><b>BACKEND ENGINEERING &nbsp;/&nbsp; DEVELOPER TOOLS</b></sub>
 
-I also work on collaborative projects that explore practical applications of software engineering and artificial intelligence.
+Inconsistent filenames are hard to search and automate. Open Plate is a REST API and web application that converts raw filenames into structured, machine-readable names.
 
-### What I Focus On
+```text
+google chrome passwords.csv  ->  gogl_chrm_pswd_usen_291226.csv
+```
 
-- **Backend Engineering:** REST APIs, service architecture and backend systems.
-- **Software Quality:** Testing, debugging, validation and reliability.
-- **Database Engineering:** Relational databases, data modelling and persistence.
-- **Security Engineering:** Secrets management, secure API design and application security.
-- **AI/ML Engineering:** Deep learning, computer vision and medical image analysis.
+- Rule-based parser with stop-word removal, brand overrides and four-letter codes
+- SQLite persistence with UUID-based retrieval, documented through Swagger UI
+- **My contribution:** implemented the API, then added the React interface and Jest/Supertest coverage
 
----
+`TypeScript` `Node.js` `Express` `SQLite` `React` `Vite`
 
-## 🛠️ Technologies & Tools
+<br>
 
-### Programming Languages
+### [Secrets Management Vault](https://github.com/trinab-shan/8_Secrets_Management_Vault)
 
-<p>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/></a>
-  <a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/></a>
-  <a href="https://www.w3.org/html/"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/></a>
-  <a href="https://www.w3.org/Style/CSS/"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/></a>
-</p>
+<sub><b>BACKEND ENGINEERING &nbsp;/&nbsp; SECURITY</b></sub>
 
-### Backend & API Development
+A proof-of-concept service for keeping credentials out of application code, with one interface over several secret stores.
 
-<p>
-  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/></a>
-  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/></a>
-  <a href="https://expressjs.com/"><img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/></a>
-  <a href="https://pydantic.dev/"><img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/></a>
-  <a href="https://swagger.io/specification/"><img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=swagger&logoColor=white" alt="OpenAPI"/></a>
-</p>
+- Interchangeable in-memory, environment and OpenBao (KV v2) backends
+- Versioned updates, audit logging and Pydantic request validation
+- **Current scope:** local prototype; authentication is a placeholder
 
-### Frontend Development
+`Python` `FastAPI` `Pydantic` `OpenBao` `pytest`
 
-<p>
-  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/></a>
-  <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/></a>
-  <a href="https://vite.dev/"><img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/></a>
-  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/></a>
-</p>
+<br>
 
-### AI & Machine Learning
+### NEXERA
 
-<p>
-  <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/></a>
-  <a href="https://www.tensorflow.org/"><img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/></a>
-  <a href="https://numpy.org/"><img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/></a>
-  <a href="https://scikit-learn.org/"><img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit Learn"/></a>
-</p>
+<sub><b>ARTIFICIAL INTELLIGENCE &nbsp;/&nbsp; HEALTHCARE TECHNOLOGY</b></sub>
 
-### Databases & Infrastructure
+A collaboratively built decision-support prototype for brain MRI, exploring tumour classification and medical image analysis. It is a research prototype, not a clinically validated diagnostic system.
 
-<p>
-  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/></a>
-  <a href="https://www.sqlite.org/"><img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/></a>
-  <a href="https://supabase.com/"><img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/></a>
-  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/></a>
-  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/></a>
-  <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
+`Python` `PyTorch` `ResNet50` `FastAPI` `React` `TypeScript`
 
-### Security & Testing
+<br>
 
-<p>
-  <a href="https://openbao.org/"><img src="https://img.shields.io/badge/OpenBao-4B5563?style=for-the-badge&logo=vault&logoColor=white" alt="OpenBao"/></a>
-  <a href="https://aws.amazon.com/secrets-manager/"><img src="https://img.shields.io/badge/AWS_Secrets_Manager-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Secrets Manager"/></a>
-  <a href="https://vitest.dev/"><img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/></a>
-  <a href="https://jestjs.io/"><img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest"/></a>
-</p>
+### DEVIRADHAMANI Institute of Film Technology Platform
+
+<sub><b>FULL-STACK DEVELOPMENT &nbsp;/&nbsp; APPLICATION SECURITY</b></sub>
+
+An institutional website and admissions platform with application and contact workflows.
+
+- Server-side input validation and rate limiting
+- Bot protection on public forms and email notifications
+
+`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Zod` `Turnstile` `Upstash Redis` `Resend` `Vitest`
+
+<br>
+
+### [CertiWipe](https://github.com/trinab-shan/6__CertiWipe)
+
+<sub><b>DESKTOP SYSTEMS &nbsp;/&nbsp; SECURITY</b></sub>
+
+A Windows utility for sanitising files, folders and drive free space, producing a signed PDF report of each operation.
+
+- Electron interface driving a Python engine built around Microsoft SDelete
+- Ed25519-signed report data, with PDF generation through ReportLab
+- **Limitation:** overwrite-based erasure cannot be guaranteed on all hardware, particularly SSDs
+
+`Electron` `JavaScript` `Python` `Ed25519` `ReportLab`
 
 ---
 
-## 🚀 Featured Projects
+## Technical Stack
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>Open Locker</h3>
-      <p>A multi-cloud secrets management platform with a TypeScript SDK and provider abstraction for OpenBao and AWS Secrets Manager.</p>
-      <p><b>Stack:</b> TypeScript · Python · FastAPI · OpenBao · AWS SDK · Docker</p>
-      <a href="https://github.com/trinab-shan/8_Secrets_Management_Vault">Explore Repository →</a>
-    </td>
-    <td width="50%">
-      <h3>NEXERA</h3>
-      <p>A team-built AI-powered brain MRI decision-support prototype exploring tumour classification and medical image analysis.</p>
-      <p><b>Stack:</b> Python · PyTorch · FastAPI · React · TypeScript</p>
-      <i>Project repository link to be added.</i>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>Open Plate</h3>
-      <p>A REST API and web application that transforms raw filenames into standardised, machine-readable names.</p>
-      <p><b>Stack:</b> TypeScript · Node.js · Express · React · SQLite</p>
-      <a href="https://github.com/trinab-shan/dapa_open_plate">Explore Repository →</a>
-    </td>
-    <td width="50%">
-      <h3>CertiWipe</h3>
-      <p>A Windows desktop utility for file sanitisation workflows and digitally signed sanitisation reports.</p>
-      <p><b>Stack:</b> Electron · Python · JavaScript · Cryptography</p>
-      <a href="https://github.com/trinab-shan/6__CertiWipe">Explore Repository →</a>
-    </td>
-  </tr>
-</table>
+| Discipline | Technologies |
+| :--- | :--- |
+| **Languages** | [Python](https://docs.python.org/3/) · [TypeScript](https://www.typescriptlang.org/docs/) · [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) · [SQL](https://www.postgresql.org/docs/current/sql.html) · [HTML](https://html.spec.whatwg.org/) · [CSS](https://www.w3.org/Style/CSS/) |
+| **Backend** | [Node.js](https://nodejs.org/en/docs) · [Express](https://expressjs.com/) · [FastAPI](https://fastapi.tiangolo.com/) · [Pydantic](https://docs.pydantic.dev/) · [Zod](https://zod.dev/) · [OpenAPI](https://spec.openapis.org/oas/latest.html) |
+| **Frontend and desktop** | [React](https://react.dev/) · [Next.js](https://nextjs.org/docs) · [Vite](https://vite.dev/guide/) · [Electron](https://www.electronjs.org/docs/latest/) |
+| **AI/ML** | [PyTorch](https://pytorch.org/docs/stable/index.html) · [ResNet50](https://pytorch.org/vision/stable/models/generated/torchvision.models.resnet50.html) |
+| **Data** | [SQLite](https://www.sqlite.org/docs.html) · [PostgreSQL](https://www.postgresql.org/docs/) · [Supabase](https://supabase.com/docs) |
+| **Security** | [OpenBao](https://openbao.org/docs/) · [Ed25519](https://datatracker.ietf.org/doc/html/rfc8032) · [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/) |
+| **Testing** | [Jest](https://jestjs.io/docs/getting-started) · [Supertest](https://github.com/forwardemail/supertest) · [Vitest](https://vitest.dev/guide/) · [pytest](https://docs.pytest.org/) |
+| **Tooling** | [Git](https://git-scm.com/doc) · [Docker](https://docs.docker.com/) |
+
+## Engineering Focus
+
+- **Backend and APIs:** clear contracts, input validation and predictable error handling
+- **Data and architecture:** relational modelling, persistence and well-defined boundaries
+- **Reliability:** automated testing and methodical debugging
+- **Security and AI/ML:** secrets management, secure defaults and applied deep learning
+
+## Recognition
+
+- **Winner**, Wadhwani Young Technocrats 3.0
+- **Winner**, CTL Ideathon
+- **Two-time winner**, national-level hackathons
+- **Top 100 Finalist**, StartupTN
 
 ---
-
-## 🏆 Achievements & Recognition
-
-- **StartupTN Top 100 Finalist**
-- **Wadhwani Young Technocrats 3.0 Winner**
-- **CTL Ideathon Winner**
-- **Two-time National-Level Hackathon Winner**
-
----
-
-## 📊 GitHub Activity
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=trinab-shan&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trinab-shan&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
+<p>Open to conversations about backend engineering, security and applied AI.</p>
 
-  <br/>
-
-  <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=trinab-shan&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
-
-</div>
-
----
-
-## 🎯 Currently Exploring
-
-- Strengthening computer science and software engineering fundamentals.
-- Backend systems, API architecture and database engineering.
-- Software testing, debugging and application reliability.
-- Security engineering and AI/ML applications.
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in connecting with software engineers, developers, researchers, and people building meaningful technology.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/trinab-shan-s/">
-    <img src="https://img.shields.io/badge/LinkedIn-Trinab_Shan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/trinab-shan">
-    <img src="https://img.shields.io/badge/GitHub-trinab--shan-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://trinab-shan.com">
-    <img src="https://img.shields.io/badge/Website-trinab--shan.com-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
+<p>
+  <a href="https://www.linkedin.com/in/trinab-shan-s/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:trinabshan06@gmail.com">trinabshan06@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://github.com/trinab-shan">GitHub</a>
+  <!-- Enable once the site is live: &nbsp;·&nbsp; <a href="https://trinab-shan.com">Portfolio</a> -->
 </p>
-
-<div align="center">
-
-  <i>Build with purpose. Understand deeply. Improve continuously.</i>
 
 </div>
