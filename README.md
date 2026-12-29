@@ -160,7 +160,7 @@ Ordinary deletion leaves data on disk and no record of what was done. CertiWipe 
 - **2x National Hackathon Winner**
 - **Winner**, Wadhwani Young Technocrats 3.0
 - **Winner**, CTL Ideathon
-- **Top 100 Finalist**, StartupTN
+- **Top 100 Startup Recognition**, StartupTN
 
 ---
 
