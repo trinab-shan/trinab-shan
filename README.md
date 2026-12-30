@@ -85,7 +85,7 @@ A full-stack website and admissions platform for a film technology institute, br
 
 <br>
 
-### [Baghewala Field Digital Twin](https://github.com/trinab-shan/10_Baghewala_Digital_Twin)
+### [Oil Field Digital Twin](https://github.com/trinab-shan/10_Baghewala_Digital_Twin)
 
 <sub><b>APPLIED AI/ML &nbsp;/&nbsp; ENERGY SYSTEMS</b></sub>
 
