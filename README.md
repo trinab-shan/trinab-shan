@@ -21,7 +21,29 @@
 
 I work mainly on backend services: API design, persistence, testing and debugging. Alongside that, I explore application security and apply machine learning to practical problems. I would rather understand why a system behaves the way it does than settle for code that only appears to work.
 
+## Technical Stack
+
+| Discipline | Technologies |
+| :--- | :--- |
+| **Languages** | [Python](https://docs.python.org/3/) · [TypeScript](https://www.typescriptlang.org/docs/) · [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) · [SQL](https://www.postgresql.org/docs/current/sql.html) · [HTML](https://html.spec.whatwg.org/) · [CSS](https://www.w3.org/Style/CSS/) |
+| **Backend** | [Node.js](https://nodejs.org/en/docs) · [Express](https://expressjs.com/) · [FastAPI](https://fastapi.tiangolo.com/) · [Pydantic](https://docs.pydantic.dev/) · [Zod](https://zod.dev/) · [OpenAPI](https://spec.openapis.org/oas/latest.html) |
+| **Frontend and desktop** | [React](https://react.dev/) · [Next.js](https://nextjs.org/docs) · [Vite](https://vite.dev/guide/) · [Material UI](https://mui.com/material-ui/getting-started/) · [Electron](https://www.electronjs.org/docs/latest/) |
+| **AI/ML** | [PyTorch](https://pytorch.org/docs/stable/index.html) · [ResNet50](https://pytorch.org/vision/stable/models/generated/torchvision.models.resnet50.html) · [scikit-learn](https://scikit-learn.org/stable/) · [XGBoost](https://xgboost.readthedocs.io/) · [Streamlit](https://docs.streamlit.io/) |
+| **Data** | [SQLite](https://www.sqlite.org/docs.html) · [PostgreSQL](https://www.postgresql.org/docs/) · [Supabase](https://supabase.com/docs) |
+| **Security** | [OpenBao](https://openbao.org/docs/) · [AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/) · [Ed25519](https://datatracker.ietf.org/doc/html/rfc8032) · [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/) |
+| **Testing** | [Jest](https://jestjs.io/docs/getting-started) · [Supertest](https://github.com/forwardemail/supertest) · [Vitest](https://vitest.dev/guide/) · [pytest](https://docs.pytest.org/) |
+| **Tooling** | [Git](https://git-scm.com/doc) · [Docker](https://docs.docker.com/) |
+
+---
+
 ## Selected Work
+
+- [Open Locker](https://github.com/trinab-shan/Open_Locker)
+- [NEXERA.ai](https://github.com/trinab-shan/NEXERA.ai)
+- [Cineatelier](https://github.com/trinab-shan/Cineatelier)
+- [Oil Field Digital Twin](https://github.com/trinab-shan/10_Baghewala_Digital_Twin)
+- [Open Plate](https://github.com/trinab-shan/dapa_open_plate)
+- [CertiWipe](https://github.com/trinab-shan/6__CertiWipe)
 
 ### [Open Locker](https://github.com/trinab-shan/Open_Locker)
 
@@ -133,19 +155,6 @@ Ordinary deletion leaves data on disk and no record of what was done. CertiWipe 
 `Electron` `JavaScript` `Python` `Ed25519` `ReportLab`
 
 ---
-
-## Technical Stack
-
-| Discipline | Technologies |
-| :--- | :--- |
-| **Languages** | [Python](https://docs.python.org/3/) · [TypeScript](https://www.typescriptlang.org/docs/) · [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) · [SQL](https://www.postgresql.org/docs/current/sql.html) · [HTML](https://html.spec.whatwg.org/) · [CSS](https://www.w3.org/Style/CSS/) |
-| **Backend** | [Node.js](https://nodejs.org/en/docs) · [Express](https://expressjs.com/) · [FastAPI](https://fastapi.tiangolo.com/) · [Pydantic](https://docs.pydantic.dev/) · [Zod](https://zod.dev/) · [OpenAPI](https://spec.openapis.org/oas/latest.html) |
-| **Frontend and desktop** | [React](https://react.dev/) · [Next.js](https://nextjs.org/docs) · [Vite](https://vite.dev/guide/) · [Material UI](https://mui.com/material-ui/getting-started/) · [Electron](https://www.electronjs.org/docs/latest/) |
-| **AI/ML** | [PyTorch](https://pytorch.org/docs/stable/index.html) · [ResNet50](https://pytorch.org/vision/stable/models/generated/torchvision.models.resnet50.html) · [scikit-learn](https://scikit-learn.org/stable/) · [XGBoost](https://xgboost.readthedocs.io/) · [Streamlit](https://docs.streamlit.io/) |
-| **Data** | [SQLite](https://www.sqlite.org/docs.html) · [PostgreSQL](https://www.postgresql.org/docs/) · [Supabase](https://supabase.com/docs) |
-| **Security** | [OpenBao](https://openbao.org/docs/) · [AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/) · [Ed25519](https://datatracker.ietf.org/doc/html/rfc8032) · [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/) |
-| **Testing** | [Jest](https://jestjs.io/docs/getting-started) · [Supertest](https://github.com/forwardemail/supertest) · [Vitest](https://vitest.dev/guide/) · [pytest](https://docs.pytest.org/) |
-| **Tooling** | [Git](https://git-scm.com/doc) · [Docker](https://docs.docker.com/) |
 
 ## Engineering Focus
 
